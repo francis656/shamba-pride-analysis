@@ -7,7 +7,7 @@ data = pd.read_csv("data/shamba_sales.csv")
 # 2️⃣ Add revenue column
 data["Revenue"] = data["Quantity"] * data["Price"]
 
-# 3️⃣ Clean data
+# 3️⃣ Cleaning data
 data = data.dropna().drop_duplicates()
 
 # 4️⃣ Analyze
